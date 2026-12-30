@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>استوديو مستر محمد — مصادر الصور والفيديو في مكان واحد</title>
+<meta name="description" content="دليل وروابط مصادر الصور والفيديو المجانية لاستوديو مستر محمد: حدود مجانية موثقة، علامة مائية، وقواعد الشغل.">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WCYM1SLLNP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WCYM1SLLNP');
+</script>
+<style>
+  :root{
+    --bg:#f4f6f9; --surface:#ffffff; --surface-2:#eef2f7;
+    --text:#1c2733; --muted:#5b6b7c; --border:#d9e2ec;
+    --accent:#2563eb; --accent-soft:#e3edfd; --ok:#15803d; --warn:#b45309;
+    --shadow:0 2px 10px rgba(20,40,70,.08);
+  }
+  html[data-theme="dark"]{
+    --bg:#0d1420; --surface:#16202f; --surface-2:#1c2a3d;
+    --text:#e8eef6; --muted:#9db0c4; --border:#2a3a50;
+    --accent:#5b9bff; --accent-soft:#1d3357; --ok:#4ade80; --warn:#fbbf24;
+    --shadow:0 2px 10px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;transition:background .25s,color .25s}
+  a{color:var(--accent);text-decoration:none}
+  header{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--border);box-shadow:var(--shadow)}
+  .bar{max-width:1100px;margin:auto;display:flex;align-items:center;gap:10px;padding:10px 14px}
+  .bar h1{font-size:1.05rem;font-weight:700;flex:1}
+  .bar h1 small{display:block;font-size:.75rem;color:var(--muted);font-weight:400}
+  .icon-btn{background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:.85rem;cursor:pointer}
+  .icon-btn:hover{border-color:var(--accent)}
+  /* side menu */
+  #sideMenu{position:fixed;top:0;right:-280px;width:260px;height:100%;background:var(--surface);border-left:1px solid var(--border);z-index:100;transition:right .25s;padding:18px;box-shadow:var(--shadow)}
+  #sideMenu.open{right:0}
+  #sideMenu h2{font-size:1rem;margin-bottom:12px}
+  #sideMenu a{display:block;padding:9px 10px;border-radius:8px;color:var(--text);font-size:.95rem}
+  #sideMenu a:hover{background:var(--accent-soft)}
+  #overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:90;display:none}
+  #overlay.show{display:block}
+  main{max-width:1100px;margin:auto;padding:20px 14px 50px}
+  .intro{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow);margin-bottom:22px}
+  .intro p{color:var(--muted);font-size:.95rem}
+  section{margin-bottom:30px}
+  section>h2{font-size:1.2rem;margin-bottom:4px}
+  section>.sub{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+  .card h3{font-size:1.02rem}
+  .badge{align-self:flex-start;font-size:.72rem;padding:2px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:700}
+  .badge.trial{background:transparent;border:1px solid var(--warn);color:var(--warn)}
+  .card dl{font-size:.88rem;color:var(--muted)}
+  .card dt{font-weight:700;color:var(--text);display:inline}
+  .card dd{display:inline}
+  .card .row{margin:2px 0}
+  .open-btn{margin-top:auto;align-self:flex-start;background:var(--accent);color:#fff;border:none;border-radius:8px;padding:7px 16px;font-size:.88rem;cursor:pointer}
+  .open-btn:hover{opacity:.88}
+  .no-link{margin-top:auto;font-size:.82rem;color:var(--muted)}
+  .panel{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+  .panel ol,.panel ul{padding-right:20px}
+  .panel li{margin:7px 0;font-size:.96rem}
+  .steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+  .step{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+  .step .num{width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.9rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 14px;border-top:1px solid var(--border)}
+  @media(max-width:560px){.bar h1{font-size:.95rem}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <button class="icon-btn" id="menuBtn" aria-label="القائمة">☰</button>
+    <h1>استوديو مستر محمد
+      <small>مصادر الصور والفيديو في مكان واحد</small>
+    </h1>
+    <button class="icon-btn" id="themeBtn" aria-label="الوضع الليلي أو النهاري">🌙 ليلي</button>
+  </div>
+</header>
+
+<nav id="sideMenu" aria-label="قائمة الأقسام">
+  <h2>الأقسام</h2>
+  <a href="#tested">١ — مصادر مجربة</a>
+  <a href="#backup">٢ — احتياطي للتجربة</a>
+  <a href="#rules">٣ — قواعد الشغل</a>
+  <a href="#steps">٤ — خطوات الشغل</a>
+  <a href="https://mohamed3692.github.io/home/">الموقع العام — محمد هوب</a>
+</nav>
+<div id="overlay"></div>
+
+<main>
+  <div class="intro">
+    <p>الصفحة دي دليل وروابط بس: كل مصدر مكتوب جنبه ينفع في إيه، حده المجاني كام، وعليه علامة مائية ولا لا. التوليد نفسه بيحصل على موقع كل أداة بحسابنا الواحد، من غير مفاتيح مدفوعة ومن غير تجاوز لأي حد مجاني. لما حصة مصدر تخلص، نفتح الصفحة دي ونروح للبديل الجاهز.</p>
+  </div>
+
+  <section id="tested">
+    <h2>١ — مصادر مجربة</h2>
+    <p class="sub">جربناها بنفسنا وحدودها معروفة.</p>
+    <div class="grid">
+
+      <article class="card">
+        <span class="badge">المصدر الأساسي</span>
+        <h3>Google Flow</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>مشاهد كرتون بشخصية ثابتة، فيديو عمودي 720p.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>50 وحدة في اليوم، المشهد 8 ثواني بـ24 وحدة، يعني حوالي مشهدين في اليوم.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>لا، المشاهد نظيفة.</dd></dl></div>
+        <a class="open-btn" href="https://flow.google.com" target="_blank" rel="noopener">افتح Flow</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">مجرب</span>
+        <h3>PixVerse</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>مشاهد كرتون احتياطية لما حصة Flow تخلص، 5 ثواني عمودي.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>60 رصيد في اليوم تتجدد يوميًا.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>أيوه في المجاني، إزالتها مدفوعة.</dd></dl></div>
+        <a class="open-btn" href="https://app.pixverse.ai" target="_blank" rel="noopener">افتح PixVerse</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">مجرب</span>
+        <h3>TAAFT — مولد الفيديو</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>مشاهد فيديو احتياطية وتمديد المشاهد ودمجها.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>100 فيديو في اليوم، الفيديو 8 ثواني.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>لا.</dd></dl></div>
+        <a class="open-btn" href="https://theresanaiforthat.com/@taaft/video-generator/" target="_blank" rel="noopener">افتح TAAFT</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">مونتاج</span>
+        <h3>CapCut</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>تجميع المشاهد على صوت مستر محمد، ترجمة مصاحبة، قص وضبط الإيقاع.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>المونتاج الأساسي مجاني.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>لا في التصدير الأساسي، ونتأكد قبل النشر.</dd></dl></div>
+        <a class="open-btn" href="https://www.capcut.com" target="_blank" rel="noopener">افتح CapCut</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">تحضير</span>
+        <h3>NotebookLM</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>تنظيم مصادر المنهج وتلخيصها لتحضير الدروس والبوكليت، مع المراجعة الرسمية قبل النشر أو البيع.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>مجاني بحساب جوجل ضمن حدوده المعلنة.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>لا ينطبق، أداة تحضير مش توليد فيديو.</dd></dl></div>
+        <a class="open-btn" href="https://notebooklm.google.com" target="_blank" rel="noopener">افتح NotebookLM</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="backup">
+    <h2>٢ — احتياطي للتجربة</h2>
+    <p class="sub">أسماء وصلتنا من مراجعات القنوات. حدودها المجانية غير مؤكدة، فلا اعتماد عليها قبل تجربة قصيرة بنفسنا وتسجيل الحد الحقيقي هنا.</p>
+    <div class="grid">
+
+      <article class="card">
+        <span class="badge trial">للتجربة — الحد غير مؤكد</span>
+        <h3>Google Vids</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>فيديوهات بشخصيات ثابتة من الهاتف حسب ما اتقال، نقارنه بـFlow.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>غير مؤكد.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>غير مؤكدة.</dd></dl></div>
+        <a class="open-btn" href="https://vids.google.com" target="_blank" rel="noopener">افتح Google Vids</a>
+      </article>
+
+      <article class="card">
+        <span class="badge trial">للتجربة — الحد غير مؤكد</span>
+        <h3>VidoGrid</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>مشاهد فيديو من الهاتف، مصدر احتياطي محتمل.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>غير مؤكد.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>غير مؤكدة.</dd></dl></div>
+        <p class="no-link">لا رابط مؤكد عندنا لسه — نضيفه بعد الفحص.</p>
+      </article>
+
+      <article class="card">
+        <span class="badge trial">للتجربة — الحد غير مؤكد</span>
+        <h3>Arena AI</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>صور ومشاهد كرتونية وقصص طويلة من الهاتف حسب ما اتقال.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>غير مؤكد.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>غير مؤكدة.</dd></dl></div>
+        <p class="no-link">لا رابط مؤكد عندنا لسه — نضيفه بعد الفحص.</p>
+      </article>
+
+      <article class="card">
+        <span class="badge trial">للتجربة — الحد غير مؤكد</span>
+        <h3>MagicHour</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>فيديو وصور وتحريك صور من الهاتف، بناخد منه تحريك الصور بس.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>غير مؤكد.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>غير مؤكدة.</dd></dl></div>
+        <p class="no-link">لا رابط مؤكد عندنا لسه — نضيفه بعد الفحص.</p>
+      </article>
+
+      <article class="card">
+        <span class="badge trial">للتجربة — الحد غير مؤكد</span>
+        <h3>Dola AI</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>مشاهد إضافية من الهاتف، مصدر احتياطي محتمل.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>غير مؤكد، و«بلا حدود» عنده معناها تبديل حسابات وده مرفوض.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>غير مؤكدة.</dd></dl></div>
+        <p class="no-link">لا رابط مؤكد عندنا لسه — نضيفه بعد الفحص.</p>
+      </article>
+
+      <article class="card">
+        <span class="badge trial">للتجربة — الحد غير مؤكد</span>
+        <h3>Leonardo</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>صور للشخصية والمشاهد والمصغرات.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>150 توكن في اليوم حسب المعلن، يحتاج تأكيد بالتجربة.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>غير مؤكدة.</dd></dl></div>
+        <a class="open-btn" href="https://leonardo.ai" target="_blank" rel="noopener">افتح Leonardo</a>
+      </article>
+
+      <article class="card">
+        <span class="badge trial">للتجربة — الحد غير مؤكد</span>
+        <h3>StrokeVideo</h3>
+        <div class="row"><dl><dt>ينفع في:</dt> <dd>فيديو سبورة بيضاء متحرك لمسائل الرياضيات، الصورة ماشية مع الصوت.</dd></dl></div>
+        <div class="row"><dl><dt>الحد المجاني:</dt> <dd>غير مؤكد، تجربة واحدة أولًا وفحص الأرقام والعربي والمزامنة.</dd></dl></div>
+        <div class="row"><dl><dt>علامة مائية:</dt> <dd>غير مؤكدة.</dd></dl></div>
+        <a class="open-btn" href="https://strokevideo.com" target="_blank" rel="noopener">افتح StrokeVideo</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="rules">
+    <h2>٣ — قواعد الشغل</h2>
+    <p class="sub">ثابتة مهما الأداة اتغيرت.</p>
+    <div class="panel">
+      <ul>
+        <li><strong>صوت مستر محمد هو الأساس:</strong> اللي يسمع يقول مصري. لا صوت مولد ولا تقليد صوت حد.</li>
+        <li><strong>شخصية ثابتة واحدة:</strong> قميص أزرق وبنطلون رمادي وشعر أسود قصير، من أول مشهد لآخر مشهد، بلا تغيير ولا إعادة تصميم من غير موافقة.</li>
+        <li><strong>لا حسابات متعددة:</strong> حساب واحد لكل أداة، وزيادة الحصة بالتبديل بين الحسابات مرفوضة.</li>
+        <li><strong>لا دفع قبل أول دخل:</strong> لا اشتراك ولا بطاقة ولا تجربة بتتحول لمدفوع تلقائيًا.</li>
+        <li><strong>«بلا حدود» تسويق:</strong> كل أداة ليها حد مجاني، والحد الحقيقي هو اللي نجربه بنفسنا ويتكتب هنا.</li>
+        <li><strong>المجاني غير التجاري لا يُنشر به:</strong> لو شروط الأداة تمنع النشر التجاري بالمجاني، تبقى للتجربة بس.</li>
+        <li><strong>العرض قبل النشر:</strong> الفيديو الكامل يتشاف الأول، وبعد الموافقة يترفع مرة واحدة بإفصاح الذكاء الاصطناعي.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="steps">
+    <h2>٤ — خطوات الشغل</h2>
+    <p class="sub">نفس الترتيب كل مرة، من الفكرة للنشر.</p>
+    <div class="steps">
+      <div class="step"><div class="num">١</div><h3>السكريبت</h3><p>جمل مصرية قصيرة، جملة لكل مشهد، والأرقام مكتوبة أرقامًا.</p></div>
+      <div class="step"><div class="num">٢</div><h3>المشاهد</h3><p>مشهد مشهد بالشخصية الثابتة، والصورة في مزامنة مع الكلام.</p></div>
+      <div class="step"><div class="num">٣</div><h3>صوت مستر محمد</h3><p>تسجيل في مكان هادئ، جملة جملة وبينها وقفات صغيرة.</p></div>
+      <div class="step"><div class="num">٤</div><h3>المونتاج</h3><p>تجميع المشاهد على الصوت في CapCut، بلا حركات مكررة ولا شاشة مقسومة.</p></div>
+      <div class="step"><div class="num">٥</div><h3>العرض قبل النشر</h3><p>الفيديو الكامل يتعرض الأول، وبعد الموافقة يترفع بإفصاح الذكاء الاصطناعي.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  استوديو مستر محمد — دليل مصادر، التوليد على مواقع الأدوات نفسها بحسابنا الواحد وضمن حدودها المجانية.
+</footer>
+
+<script>
+  var menu=document.getElementById('sideMenu'),overlay=document.getElementById('overlay');
+  function closeMenu(){menu.classList.remove('open');overlay.classList.remove('show');}
+  document.getElementById('menuBtn').addEventListener('click',function(){menu.classList.add('open');overlay.classList.add('show');});
+  overlay.addEventListener('click',closeMenu);
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+  var themeBtn=document.getElementById('themeBtn');
+  function setTheme(t){
+    document.documentElement.setAttribute('data-theme',t);
+    themeBtn.textContent=(t==='dark')?'☀️ نهاري':'🌙 ليلي';
+    try{localStorage.setItem('studio-theme',t);}catch(e){}
+  }
+  var saved='light';
+  try{saved=localStorage.getItem('studio-theme')||'light';}catch(e){}
+  setTheme(saved);
+  themeBtn.addEventListener('click',function(){
+    setTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');
+  });
+</script>
+</body>
+</html>
